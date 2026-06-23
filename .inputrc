@@ -1,0 +1,40 @@
+# Readline defaults for prefix history search.
+$include /etc/inputrc
+
+set editing-mode emacs
+set bell-style none
+set completion-ignore-case on
+set completion-map-case on
+set show-all-if-ambiguous on
+set show-all-if-unmodified on
+set colored-stats on
+set mark-symlinked-directories on
+set skip-completed-text on
+set enable-bracketed-paste on
+set history-size 20000
+set revert-all-at-newline on
+
+# History navigation by prefix.
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+"\C-p": history-search-backward
+"\C-n": history-search-forward
+
+# Incremental search stays available.
+"\C-r": reverse-search-history
+"\C-s": forward-search-history
+"\C-g": abort
+
+# Word and line editing.
+"\e[1;5C": forward-word
+"\e[1;5D": backward-word
+"\ef": forward-word
+"\eb": backward-word
+"\C-w": unix-word-rubout
+"\C-u": unix-line-discard
+"\C-t": transpose-chars
+"\e.": yank-last-arg
+
+# Session control.
+"\C-l": clear-screen
+"\C-x\C-r": re-read-init-file
