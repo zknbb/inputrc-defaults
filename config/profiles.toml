@@ -1,0 +1,12 @@
+# Profile table read by install.sh --profile.
+# Each entry lists the directive groups the profile expects from .inputrc.
+
+[profiles.minimal]
+description = "History search bindings only."
+sets = ["editing-mode", "history-search"]
+bindings = ["\\e[A", "\\e[B", "\\C-p", "\\C-n"]
+
+[profiles.full]
+description = "All bindings and completion tweaks shipped in .inputrc."
+sets = ["editing-mode", "completion", "history-search", "word-motion"]
+bindings = ["\\e[A", "\\e[B", "\\C-p", "\\C-n", "\\C-r", "\\C-s"]
